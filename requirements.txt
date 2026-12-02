@@ -1,0 +1,7 @@
+nltk
+gensim
+numpy
+scipy
+matplotlib
+ipykernel
+jupyter
